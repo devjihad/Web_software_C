@@ -1,5 +1,5 @@
-@import "tailwindcss";
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import "tailwindcss";
 
 @theme{
     --default-font-family: "Inter", sans-serif;
@@ -13,4 +13,9 @@
     --color-web-gray3: #E9F0F8;
     --color-web-gray4: #45587C;
 
+}
+@layer utilities{
+    .container{
+        @apply max-w-285 mx-auto
+    }
 }

@@ -1,3 +1,4 @@
+import Navbar from "./Component/Navbar/Navbar"
 
 function App() {
  
@@ -5,7 +6,7 @@ function App() {
   return (
     <>
       <div>
-        <h2 className="text-web-gray1">sdfjdslfjkdskfj</h2>
+      <Navbar/>
       </div>
     </>
   )
