@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+@theme{
+    --default-font-family: "Inter", sans-serif;
+    --color-web-brand2 : #7451FD;
+    --color-web-black0: #050111;
+    --color-web-black1: #1E1E1F;
+    --color-web-black2: #38435C;
+    --color-web-black3: #1A2130;
+    --color-web-gray1: #6F7B88;
+    --color-web-gray2: #A9B0B8;
+    --color-web-gray3: #E9F0F8;
+    --color-web-gray4: #45587C;
+
+}
